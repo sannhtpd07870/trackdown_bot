@@ -1,0 +1,8 @@
+tunnel: 10b08bcb-5016-4277-9c85-175a645fdd7a
+credentials-file: C:\Users\nguye\.cloudflared\10b08bcb-5016-4277-9c85-175a645fdd7a.json
+protocol: h2mux
+
+ingress:
+  - hostname: webhook.nhts2004.id.vn  
+    service: http://localhost:8888
+  - service: http_status:404
